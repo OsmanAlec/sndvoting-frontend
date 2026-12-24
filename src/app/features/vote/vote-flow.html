@@ -1,0 +1,12 @@
+<main class="main">
+  <div class="content">
+    <div class="left-side">
+      <app-button text="Continue" altText="Next page" (click)="navigate(1)"/>
+      <app-button text="Back" altText="Previous page" (click)="navigate(-1)"/>
+
+      <app-progress-bar [steps]=steps() [currentStep]=currentStep()></app-progress-bar>
+    </div>
+  </div>
+</main>
+
+<router-outlet/>

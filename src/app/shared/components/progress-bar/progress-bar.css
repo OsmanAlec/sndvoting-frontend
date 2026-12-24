@@ -1,0 +1,54 @@
+.flex-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.step-content {
+  border: 1px solid black;
+  border-radius: 50%;
+  height: 2rem;
+  width: 2rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+}
+
+.active-step-content{
+    border: 1px solid black;
+    border-radius: 50%;
+    height: 2rem;
+    width: 2rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+}
+
+.step-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 200px;
+  z-index: 1;
+  background-color: white;
+}
+
+.step-desc {
+  margin: 0.5rem;
+}
+
+.step-item:not(:first-child)::before {
+  content: '';
+  height: 2px;
+  width: 100%;
+  background-color: black;
+  transform: translateY(1rem) translateX(-50%) translateX(1rem);
+  z-index: -1;
+}

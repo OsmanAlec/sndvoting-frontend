@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
 import { input } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 @Component({
-  imports: [],
+  imports: [RouterLink],
   selector: 'app-button',
   styleUrl: './button.css',
   templateUrl: './button.html',

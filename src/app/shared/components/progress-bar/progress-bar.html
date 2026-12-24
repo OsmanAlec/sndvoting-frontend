@@ -1,0 +1,13 @@
+<div class="flex-container">
+    @for (step of steps(); track $index) {
+        <div class="step-item">
+            @if ($index == currentStep()){
+                <div class="active-step-content"></div>
+            } @else {
+                <div class="step-content"></div>
+            }
+            <div class="step-desc">{{step}}</div>
+        </div>
+    }
+
+</div>
